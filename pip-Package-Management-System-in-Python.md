@@ -49,3 +49,7 @@ ModuleNotFoundError: No module named 'numpy'
 >>> import scipy
 ```
 * หากไม่พบ error ใด ๆ นั่นแสดงว่าติดตั้งโปรแกรม numpy และ scipy สมบูรณ์ เช่นกัน
+
+* ใน Windows หากต้องการออกจากโปรแกรม Python ให้กดปุ่ม `<ctrl> + z` และตามด้วยกด `<enter>`
+* หากเป็นใน Linux และ MacOs ให้กดปุ่ม `<ctrl> + d`
+![macos](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python-macos.png)
