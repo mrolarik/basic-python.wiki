@@ -16,3 +16,19 @@
 ## การเรียกใช้ Python
 * เมื่อติดตั้งโปรแกรมเสร็จสมบูรณ์สามารถเรียกใช้โปรแกรม Python IDLE เพื่อทดสอบการเขียน script ภาษา Python สามารถเปิดโปรแกรมโดยกดที่ปุ่มไอคอน **Windows** และเลื่อนไปหาโปรแกรม Python
 ![IDLE](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-ide-04.png)
+* จากหน้าจอโปรแกรม Python IDLE นี้สามารถที่จะเปิดไฟล์ใหม่เพื่อใช้เขียนโปรแกรม ทำการ Debug โปรแกรม หรือทดสอบการเขียน script แบบ Interactive mode
+* สามารถเลือกที่ Python 3.7 เพื่อเปิดโปรแกรม Python เพื่อเขียน script สั้น ๆ เพื่อทดสอบโปรแกรม โดยในหน้าจอนี้จะไม่สามารถ Debug โปรแกรม หรือเปิดไฟล์เพื่อเขียน script ได้
+![Python 3.7](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-program-05.png)
+* สามารถทดสอบการเขียนโปรแกรมภาษา Python จากหน้าจอทั้ง **Python IDLE** และ **Python 3.7**
+![python-program](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-program-06.png)
+
+## การเปิด command prompt (cmd) เพื่อรัน Python
+* ให้คลิกที่ปุ่มไอคอน **Windows** และพิมพ์ **cmd** จากนั้นจะมีตัวเลือก **command prompt** ปรากฏ ให้คลิกที่ **command prompt** เพื่อเปิดหน้าจอ command prompt
+![cmd](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-cmd-07.png)
+* จากหน้าจอ command prompt หากต้องการที่จะรันโปรแกรม Python จะต้องเข้าไปยังโฟลเดอร์ที่จัดเก็บไฟล์ Python (.py) เสียก่อน เช่น
+```
+> cd Desktop\python_workspace
+> python test.py
+```
+* จากตัวอย่างคำสั่ง **cd** คือคำสั่งเพื่อเข้าไปยังโฟลเดอร์ที่ใช้เก็บไฟล์ Python
+* คำสั่ง **python test.py** คือสั่งให้โปรแกรม Python รันไฟล์ที่ชื่อ test.py
