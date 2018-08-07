@@ -22,3 +22,12 @@
 ![jupyter](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-11.png)
 * โปรแกรมจะจำลองตัวเองเป็น Web Server และเปิดเว็บบราวเซอร์เพื่อเริ่มใช้งานโปรแกรม `jupyter notebook`
 ![jupyter web](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-web-12.png)
+* ดังนั้น หากมีไฟล์อยู่ในในโฟลเดอร์ที่ทำงาน ก็จะปรากฎอยู่ใน `jupyter notebook` เช่นเดียวกัน
+
+## การสร้างไฟล์ Jupyter Notebook
+* การสร้างไฟล์นั้นสามารถทำได้โดยคลิกที่เมนู `New > Python3` เพื่อสร้างไฟล์ notebook ขึ้นมาใช้งาน
+![new](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-web-new-13.png)
+* โดยไฟล์ที่เปิดขึ้นมาใหม่จะถูกกำหนดให้ชื่อ `untitled` โดยไฟล์จะมีนามสกุล `.ipynb` ซึ่งมาจาก `iPython Notebook` ซึ่งเป็นชื่อเก่าของโปรแกรม `jupyter notebook`
+![jupyter cell](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-web-cell-14.png)
+* ลักษณะการทำงานของ `notebook` จะมีการแบ่งการทำงานออกเป็น `cell` ดังนั้น ผู้ใช้สามารถพิมพ์คำสั่งลงไปใน `cell` โดยแยก cell ได้อย่างอิสระ
+![cell](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-web-cell-15.png)
