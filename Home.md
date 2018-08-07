@@ -1,3 +1,4 @@
 Welcome to the basic-python wiki!
 
-[ดาวน์โหลดและติดตั้ง Python 3 บน Windows](https://github.com/mrolarik/basic-python/wiki/Download-and-Install-Python3)
+* [ดาวน์โหลดและติดตั้ง Python 3 บน Windows](https://github.com/mrolarik/basic-python/wiki/Download-and-Install-Python3)
+* [ติดตั้งโปรแกรม Jupyter](https://github.com/mrolarik/basic-python/wiki/Installing-Jupyter-Notebook)
