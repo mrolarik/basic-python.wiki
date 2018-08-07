@@ -3,5 +3,6 @@
 ```
 > pip install jupyter
 ```
+โดยที่ `>` คือเคอร์เซอร์ (cursor) ใน Windows command prompt
 ![jupyter notebook](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-08.png)
 
