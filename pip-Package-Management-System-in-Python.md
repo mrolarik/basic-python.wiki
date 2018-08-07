@@ -25,7 +25,7 @@
 ```
 ModuleNotFoundError: No module named 'numpy'
 ```
-* นั่นแสดงว่าโปรแกรม Python ไม่พบ Module ที่ชื่อ `numpy` ดังนั้นหากต้องการทืี่จะใช้งาน `scikit-learn` จะต้องติดตั้ง `numpy` เพิ่มเติม สามารถติดตั้ง ดังนี้
+* นั่นแสดงว่าโปรแกรม Python ไม่พบ Module ที่ชื่อ `numpy` ดังนั้นหากต้องการที่จะใช้งาน `scikit-learn` จะต้องติดตั้ง `numpy` เพิ่มเติม สามารถติดตั้ง ดังนี้
 ```
 pip install numpy
 ```
