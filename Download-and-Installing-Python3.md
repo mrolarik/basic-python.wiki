@@ -25,10 +25,14 @@
 ## การเปิด command prompt (cmd) เพื่อรัน Python
 * ให้คลิกที่ปุ่มไอคอน **Windows** และพิมพ์ `cmd` จากนั้นจะมีตัวเลือก **command prompt** ปรากฏ ให้คลิกที่ **command prompt** เพื่อเปิดหน้าจอ command prompt
 ![cmd](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-cmd-07.png)
-* จากหน้าจอ command prompt หากต้องการที่จะรันโปรแกรม Python จะต้องเข้าไปยังโฟลเดอร์ที่จัดเก็บไฟล์ Python (.py) เสียก่อน เช่น
+* จากหน้าจอ command prompt หากต้องการที่จะรันโปรแกรม Python จะต้องเข้าไปยังโฟลเดอร์ที่จัดเก็บไฟล์ Python (.py) เสียก่อน 
+![cmd](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-workspace-10.png)
 ```
-> cd Desktop\python_workspace
+> cd Desktop\olarik_ws
+> dir
 > python test.py
 ```
-* จากตัวอย่างคำสั่ง `cd` คือคำสั่งเพื่อเข้าไปยังโฟลเดอร์ที่ใช้เก็บไฟล์ Python
-* คำสั่ง `python test.py` คือสั่งให้โปรแกรม Python รันไฟล์ที่ชื่อ test.py
+จากรูปภาพข้างต้น
+* คำสั่ง `cd Desktop\olarik_ws` คือคำสั่งเพื่อเข้าไปยังโฟลเดอร์ที่ใช้เก็บไฟล์โปรแกรม Python
+* คำสั่ง `dir` คือสั่งให้แสดงไฟล์ทั้งหมดที่อยู่ในโฟลเดอร์ `olarik_ws`
+* คำสั่ง `python test.py` คือสั่งให้โปรแกรม Python รันไฟล์ที่ชื่อ test.py (ในโฟลเดอร์จะต้องมีไฟล์ `test.py` โปรแกรมภาษา Python จึงจะสามารถรันโปรแกรมได้ ดังนั้น หากไม่มีไฟล์ก็จะปรากฏข้อความ error เกิดขึ้น)
