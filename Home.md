@@ -5,7 +5,7 @@ Welcome to the basic-python wiki!
 * [pip - Package Management System in Python](https://github.com/mrolarik/basic-python/wiki/pip-Package-Management-System-in-Python)
 * [ติดตั้งโปรแกรม Jupyter](https://github.com/mrolarik/basic-python/wiki/Installing-Jupyter-Notebook)
 
-## Basic Python
+## เริ่มเขียนโปรแกรม Python - Basic Python
 * [Variables, expressions, and statements](https://github.com/mrolarik/basic-python/blob/master/variable.ipynb)
 * [string](https://github.com/mrolarik/basic-python/blob/master/string.ipynb)
 * loops  
