@@ -3,3 +3,8 @@
 * สำหรับ Linux นั้น เมื่อติดตั้ง Linux จะสามารถใช้โปรแกรม Python เวอร์ชัน 2 ได้เลย แต่หากต้องการใช้งานเวอร์ชัน 3 จะต้องติดตั้งเพิ่มเติม
 * ในตัวอย่างนี้จะติดตั้ง Python3 บน Windows ดังนั้นให้เลือกที่ เมนู **Download > Windows** และเลือกที่ Python 3.7.0
 ![python3](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-download-01.png)
+
+* เมื่อโหลดไฟล์ .exe เสร็จเรียบร้อยให้ดับเบิ้ลคลิกที่ไฟล์จากนั้นจะปรากฎหน้าจอดังต่อไปนี้
+![python-install](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-install-02.png)
+1. ให้คลิกเลือก option **Add Python 3.7 to PATH** 
+2. จากนั้นให้คลิกที่ **Install Now** เพิื่อติดตั้งโปรแกรม
