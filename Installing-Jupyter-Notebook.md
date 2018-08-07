@@ -5,4 +5,5 @@
 ```
 โดยที่ `>` คือเคอร์เซอร์ (cursor) ใน Windows command prompt
 ![jupyter notebook](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-08.png)
-
+เมื่อติดตั้งเสร็จจะปรากฏหน้าจอดังนี้
+![install jupyter](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-install-09.png)
