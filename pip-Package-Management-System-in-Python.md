@@ -30,3 +30,22 @@ ModuleNotFoundError: No module named 'numpy'
 > pip install numpy
 ```
 ![numpy](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/pip-scikit-numpy-04.png)
+* จากนั้นให้ติดตั้งโปรแกรม `scipy` 
+```
+> pip install scipy
+```
+![scipy](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/pip-scikit-scipy-05.png)
+* เมื่อติดตั้งครบทั้ง scipy, numpy, scikit-learn สามารถทดสอบการ `import` ไลบรารี่เข้ามาใช้งานได้ดังนี้
+```
+> python
+>>> import sklearn
+```
+![sklearn](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/pip-scikit-scikit-learn-06.png)
+* จากการ `import sklearn` จะไม่พบ error ใด ๆ นั่นแสดงว่าการติดตั้งไลบรารี่สมบูรณ์ สามารถใช้งาน `scikit-learn` ได้
+* หากต้องการทดสอบการ `import` numpy และ scipy สามารถทำได้โดย
+```
+> python
+>>> import numpy as np
+>>> import scipy
+```
+* หากไม่พบ error ใด ๆ นั่นแสดงว่าติดตั้งโปรแกรม numpy และ scipy สมบูรณ์ เช่นกัน
