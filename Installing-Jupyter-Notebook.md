@@ -1,7 +1,7 @@
 ## การติดตั้งโปรแกรม Jupyter Notebook
 
-* การติดตั้งโปรแกรมที่จะใช้งานร่วมกับ Python นั้นจะติดตั้งผ่าน `pip` ซึ่ง pip คือระบบบริหารจัดการแพคเกจ (Package Management System) ที่จะใช้สำหรับติดตั้งและใช้งานใน Python
-* การติดตั้ง `jupyter` หรือ `jupyter notebook` สามารถทำได้โดยเปิดโปรแกรม `command prompt` และพิมพ์คำสั่งดังต่อไปนี้
+* การติดตั้ง `jupyter` หรือ `jupyter notebook` สามารถทำได้โดยผ่าน `pip` (โดยอ่านเพิ่มเติมได้ที่ลิงก์ [pip](https://github.com/mrolarik/basic-python/wiki/pip-Package-Management-System-in-Python))
+* เปิดโปรแกรม `command prompt` และพิมพ์คำสั่งดังต่อไปนี้
 ```
 > pip install jupyter
 ```
