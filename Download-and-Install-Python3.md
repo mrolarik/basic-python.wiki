@@ -8,3 +8,6 @@
 ![python-install](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-install-02.png)
 1. ให้คลิกเลือก option **Add Python 3.7 to PATH** 
 2. จากนั้นให้คลิกที่ **Install Now** เพิื่อติดตั้งโปรแกรม
+
+* โปรแกรมจะติดตั้ง Python3 รอจนกระทั่งติดตั้งเสร็จสมบูรณ์
+![install-success](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-install-03.png)
