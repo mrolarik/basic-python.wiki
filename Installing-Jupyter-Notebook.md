@@ -39,11 +39,16 @@
 ```
 ![jupyter cmd](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/jupyter-cmd-windows.png)
 ```
-! dir 
+! dir
 ! python function.py
 ```
-* จากตัวอย่างใช้คำสั่ง `dir` เพื่อเรียกดูไฟล์ที่อยู่ในโฟลเดอร์
 * เมื่อเจอไฟล์นามสกุล `.py` จึงสามารถสั่งให้รันโปรแกรมได้ด้วยคำสั่ง `! python function.py`
+* แต่หากต้องการ `dir` เฉพาะไฟล์ของ Python (.py) สามารถใช้คำสั่ง 
+```
+! dir *.py
+```
+![dir-py](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/jupyter-cmd-dir-py.png)
+* การใช้เครื่องหมาย `*.py` หมายถึง การแสดงไฟล์ทุกไฟล์ที่อยู่ในโฟลเดอร์ที่มีนามสกุล `.py`
 
 ## การเรียกดูข้อมูลภายในไฟล์ผ่านทาง Jupyter
 * หากต้องการเรียกดูข้อมูลที่อยู่ในไฟล์ โดยปกติแล้ว Linux สามารถใช้คำสั่ง `cat` เพื่อเรียกดูเนื้อหาภายในไฟล์ได้ เช่น
