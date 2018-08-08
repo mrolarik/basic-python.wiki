@@ -31,3 +31,16 @@
 ![jupyter cell](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-web-cell-14.png)
 * ลักษณะการทำงานของ `notebook` จะมีการแบ่งการทำงานออกเป็น `cell` ดังนั้น ผู้ใช้สามารถพิมพ์คำสั่งลงไปใน `cell` โดยแยก cell ได้อย่างอิสระ
 ![cell](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python3-jupyter-web-cell-15.png)
+
+## การรันโปรแกรม Python (Python Script) ผ่านทาง Jupyter
+* ในโปรแกรม Jupyter สามารถสั่งรันโปรแกรม Python ได้โดยใช้เครื่องหมาย `!` เข้ามาเพื่อช่วยในการทำงานผ่าน command prompt
+```
+! python function.py
+```
+![jupyter cmd](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/jupyter-cmd-windows.png)
+```
+! dir 
+! python function.py
+```
+* จากตัวอย่างใช้คำสั่ง `dir` เพื่อเรียกดูไฟล์ที่อยู่ในโฟลเดอร์
+* เมื่อเจอไฟล์นามสกุล `.py` จึงสามารถสั่งให้รันโปรแกรมได้ด้วยคำสั่ง `! python function.py`
