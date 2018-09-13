@@ -91,4 +91,5 @@ Successfully installed pip-18.0 whello-0.31.1
 * จากนั้นให้เพิ่ม `path` ซึ่งก็คือ `C:\Users\Advice\AppData/Local\Programs\Python\Python37-32\Scripts` ลงไปยัง `Environment Variable` ให้เรียบร้อย และทำการทดสอบด้วยการพิมพ์คำสั่ง `> pip` หากระบบแสดงตัวเลือกของคำสั่ง `pip` แสดงว่าสามารถใช้งานได้เป็นปกติ
 
 
-
+## รายละเอียดเพิ่มเติม
+* https://stackoverflow.com/questions/4750806/how-do-i-install-pip-on-windows
