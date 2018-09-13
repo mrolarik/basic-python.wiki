@@ -56,6 +56,39 @@ ModuleNotFoundError: No module named 'numpy'
 
 
 
-## กรณีไม่สามารถใช้คำสั่ง `pip
+## กรณีไม่สามารถพิมพ์คำสั่ง `pip` ลงไปใน command prompt (cmd)
 
-## ในหน้าจอ command line (cmd) บนระบบปฏิบัติการ Windows หากไม่สามารถใช้งานคำสั่ง `pip`
+* โดยปกติแล้วโปรแกรม `pip` จะถูกติดตั้งมาพร้อมกับการติดตั้ง `python` เนื่องจากเป็นตัวจัดการ `package` ของโปรแกรม `python`  แต่ในบางกรณีที่ติดตั้ง `python` ไปแล้วไม่สามารถที่จะเรียกใช้คำสั่ง `pip` ได้ อาจเนื่องจากระบบยังไม่รู้จักคำสั่ง ดังนั้น จึงต้องเพิ่มที่อยู่ของโปรแกรม (`add path`) ของคำสั่ง `pip` ลงไปใน `Environment Variables` เพื่อทำให้ระบบรู้จักกับคำสั่ง `pip` เสียก่อน
+* ซึ่งในกรณีที่ยังไม่สามารถใช้งานคำสั่ง `pip` ระบบจะแสดงข้อความดังต่อไปนี้
+```
+'pip' is not recognized as an internal or external command,
+operable program or batch file
+```
+
+* ในกรณีนี้ หากต้องการเพิ่มที่อยู่ของคำสั่ง `pip` ลงไปใน `Environment Variables` จะต้องค้นหาที่อยู่ของคำสั่ง `pip` เสียก่อน ซึ่ง `path` ของคำสั่ง `pip` อยู่ที่ตำแหน่งดังต่อไปนี้
+```
+c:\Users\Advice\AppData\Local\Programs\Python\Python37-32\Scripts
+```
+* จากตัวอย่าง `Advice` หมายถึงชื่อเครื่อง ดังนั้นให้ตรวจสอบชื่อของเครื่องให้ถูกต้อง 
+* หากเพิ่ม `path` เรียบร้อยสามารถทดสอบด้วยการพิมพ์คำสั่ง `pip` ลงใน command prompt จากนั้นโปรแกรมจะแสดงตัวเลือก (option) ของคำสั่ง `pip` ที่สามารถใช้งานได้บนหน้าจอ ดังตัวอย่างต่อไปนี้
+
+![pip install](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python-pip-install.png)
+
+* แต่ทั้งนี้ หากทำตามขั้นตอนข้างต้นแล้วยังไม่สามารถใช้งานคำสั่ง `pip` อาจเนื่องจากยังไม่ได้ติดตั้ง `pip` ลงไปในระบบ ดังนั้นสามารถทำการติดตั้ง `pip` ได้ดังนี้
+* ให้ดาวน์โหลดไฟล์ get-pip.py จากลิงก์ดังต่อไปนี้ ([get-pip.py](https://bootstrap.pypa.io/get-pip.py)) 
+* เมื่อดาวน์โหลดไฟล์ get-pip.py เสร็จเรียบร้อย จากนั้นให้เปิดโปรแกรม command prompt และให้ `cd` ไปยังตำแหน่งที่เก็บไฟล์ `get-pip.py` จากนั้นให้พิมพ์คำสั่ง ดังนี้
+```
+> python get-pip.py
+```
+![install get-pip](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python-get-pip.png)
+
+* เมื่อพิมพ์คำสั่ง `python get-pip.py` และกดปุ่ม `enter` ระบบจะติดตั้งโปรแกรม `pip` ดังตัวอย่างข้างต้น โดยที่ระบบจะแสดงข้อความ ดังนี้
+```
+  The script wheel.exe is installed in 'C:\Users\Advice\AppData/Local\Programs\Python\Python37-32\Scripts Which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed pip-18.0 whello-0.31.1
+```
+* จากนั้นให้เพิ่ม `path` ซึ่งก็คือ `C:\Users\Advice\AppData/Local\Programs\Python\Python37-32\Scripts` ลงไปยัง `Environment Variable` ให้เรียบร้อย และทำการทดสอบด้วยการพิมพ์คำสั่ง `> pip` หากระบบแสดงตัวเลือกของคำสั่ง `pip` แสดงว่าสามารถใช้งานได้เป็นปกติ
+
+
+
