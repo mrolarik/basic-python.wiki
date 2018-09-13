@@ -57,5 +57,5 @@ C:\Users\Advice\AppData\Local\Programs\Python\Python37-32
 
 * หาก `add path` เป็นที่เรียบร้อยก็สามารถใช้งานคำสั่ง `python` บนหน้าจอ command prompt ได้
 
-รายละเอียดเพิ่มเติม
+### รายละเอียดเพิ่มเติม
 * http://www.mindphp.com/บทเรียนออนไลน์/83-python/6464-add-path-python-windows.html
