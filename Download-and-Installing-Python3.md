@@ -41,7 +41,8 @@
 
 * ในบางกรณี เมื่อติดตั้งโปรแกรม `python` ลงไปจนเสร็จสิ้น เมื่อเปิด `cmd` และพิมพ์คำสั่ง `> ptyhon` ก็อาจไม่สามารถใช้งานโปรแกรม `python` ได้ โดยระบบจะแสดงข้อผิดพลาด แสดงดังตัวอย่างต่อไปนี้
 ```
-'python' is not recognized as an internal or external command, operable program or batch file.
+'python' is not recognized as an internal or external command, 
+operable program or batch file.
 ```
 
 ![not recognized](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python-not-recognized.png)
