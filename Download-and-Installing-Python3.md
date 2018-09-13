@@ -36,3 +36,25 @@
 * คำสั่ง `cd Desktop\olarik_ws` คือคำสั่งเพื่อเข้าไปยังโฟลเดอร์ที่ใช้เก็บไฟล์โปรแกรม Python
 * คำสั่ง `dir` คือสั่งให้แสดงไฟล์ทั้งหมดที่อยู่ในโฟลเดอร์ `olarik_ws`
 * คำสั่ง `python test.py` คือสั่งให้โปรแกรม Python รันไฟล์ที่ชื่อ test.py (ในโฟลเดอร์จะต้องมีไฟล์ `test.py` โปรแกรมภาษา Python จึงจะสามารถรันโปรแกรมได้ ดังนั้น หากไม่มีไฟล์ก็จะปรากฏข้อความ error เกิดขึ้น)
+
+## กรณีไม่สามารถพิมพ์คำสั่ง `python` ลงไปใน command prompt (cmd)
+
+* ในบางกรณี เมื่อติดตั้งโปรแกรม `python` ลงไปจนเสร็จสิ้น เมื่อเปิด `cmd` และพิมพ์คำสั่ง `> ptyhon` ก็อาจไม่สามารถใช้งานโปรแกรม `python` ได้ โดยระบบจะแสดงข้อผิดพลาด แสดงดังตัวอย่างต่อไปนี้
+```
+'python' is not recognized as an internal or external command, operable program or batch file.
+```
+
+![not recognized](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python-not-recognized.png)
+
+* จากตัวอย่าง แสดงให้เห็นว่าไม่สามารถพิมพ์คำสั่ง `python` ได้เนื่องจากระบบไม่รู้จักโปรแกรม `python` หรืออาจไม่พบ `batch file` ที่จะใช้งาน ในกรณีนี้ สามารถแก้ไขปัญหาโดยทำการเพิ่มที่อยู่ (`add path`) ของโปรแกรมลงไปใน `Environment Variables` เพื่อทำให้ระบบรู้จักกับโปรแกรม `python` เสียก่อน
+* โดย `path` ที่จะทำการเพิ่มลงไปใน `Environment Variables` ก็คือที่อยู่ของคำสั่ง ซึ่งในกรณีนี้คือ
+```
+C:\Users\Advice\AppData\Local\Programs\Python\Python37-32
+```
+
+![add path](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python-add-path.png)
+
+* หาก `add path` เป็นที่เรียบร้อยก็สามารถใช้งานคำสั่ง `python` บนหน้าจอ command prompt ได้
+
+รายละเอียดเพิ่มเติม
+* http://www.mindphp.com/บทเรียนออนไลน์/83-python/6464-add-path-python-windows.html
