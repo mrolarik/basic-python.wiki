@@ -53,3 +53,9 @@ ModuleNotFoundError: No module named 'numpy'
 * ใน Windows หากต้องการออกจากโปรแกรม Python ให้กดปุ่ม `<ctrl> + z` และตามด้วยกด `<enter>`
 * หากเป็นใน Linux และ MacOs ให้กดปุ่ม `<ctrl> + d`
 ![macos](https://github.com/mrolarik/basic-python/blob/master/python-windows-img/python-macos.png)
+
+
+
+## กรณีไม่สามารถใช้คำสั่ง `pip
+
+## ในหน้าจอ command line (cmd) บนระบบปฏิบัติการ Windows หากไม่สามารถใช้งานคำสั่ง `pip`
